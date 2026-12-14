@@ -1,0 +1,526 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Gautam Kumar Jha | Telegram Community</title>
+<meta name="description" content="Join Gautam Kumar Jha's Telegram community for market updates, educational content and trading discussions.">
+<meta name="theme-color" content="#07111f">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+
+<!-- Facebook Pixel -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;
+s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
+(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init','1149951807635035');
+fbq('track','PageView');
+</script>
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1149951807635035&ev=PageView&noscript=1"/>
+</noscript>
+<!-- End Facebook Pixel -->
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root{
+    --bg:#07111f;
+    --card:#101e30;
+    --gold:#f2c875;
+    --white:#ffffff;
+    --muted:#aab7c8;
+    --green:#29d391;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'DM Sans',Arial,sans-serif;
+    background:
+        radial-gradient(circle at 50% 0%,rgba(40,91,135,.25),transparent 40%),
+        var(--bg);
+    color:var(--white);
+    min-height:100vh;
+    padding:0 15px;
+}
+
+.page{
+    width:100%;
+    max-width:480px;
+    margin:0 auto;
+}
+
+/* HEADER */
+.header{
+    display:flex;
+    align-items:center;
+    gap:11px;
+    padding:17px 5px;
+    border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.header img{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    object-fit:cover;
+    border:2px solid var(--gold);
+}
+
+.header-name{
+    font-size:15px;
+    font-weight:800;
+}
+
+/* MAIN */
+.main{
+    padding:35px 0 30px;
+    text-align:center;
+}
+
+.profile-ring{
+    width:132px;
+    height:132px;
+    margin:0 auto 20px;
+    padding:5px;
+    border-radius:50%;
+    background:linear-gradient(135deg,#ffe3a0,#b98735,#fff0c7);
+    box-shadow:0 0 35px rgba(242,200,117,.18);
+}
+
+.profile-ring img{
+    width:100%;
+    height:100%;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid var(--bg);
+}
+
+.tag{
+    display:inline-flex;
+    align-items:center;
+    gap:7px;
+    padding:7px 13px;
+    border:1px solid rgba(242,200,117,.3);
+    border-radius:30px;
+    color:var(--gold);
+    background:rgba(242,200,117,.07);
+    font-size:10px;
+    font-weight:800;
+    letter-spacing:1.4px;
+    margin-bottom:15px;
+}
+
+.tag-dot{
+    width:7px;
+    height:7px;
+    border-radius:50%;
+    background:var(--green);
+    box-shadow:0 0 8px var(--green);
+}
+
+h1{
+    font-family:'Playfair Display',serif;
+    font-size:clamp(29px,8vw,38px);
+    line-height:1.2;
+    margin-bottom:12px;
+    color:#fff;
+}
+
+.subtitle{
+    color:var(--muted);
+    font-size:14px;
+    line-height:1.7;
+    max-width:340px;
+    margin:0 auto;
+}
+
+/* BUTTON */
+.join-btn{
+    width:100%;
+    min-height:58px;
+    margin-top:25px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:11px;
+    border-radius:13px;
+    background:linear-gradient(110deg,#f7d995,#d9a94e);
+    color:#142033;
+    text-decoration:none;
+    font-size:16px;
+    font-weight:800;
+    letter-spacing:.3px;
+    box-shadow:0 9px 28px rgba(218,169,78,.22);
+    transition:transform .2s,box-shadow .2s;
+}
+
+.join-btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 13px 32px rgba(218,169,78,.32);
+}
+
+.telegram-icon{
+    width:23px;
+    height:23px;
+    fill:#142033;
+}
+
+.free-note{
+    margin-top:13px;
+    color:#9baabd;
+    font-size:11px;
+}
+
+/* STATUS */
+.status{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    margin-top:23px;
+    color:#c8d5e5;
+    font-size:12px;
+}
+
+.status-dot{
+    height:8px;
+    width:8px;
+    border-radius:50%;
+    background:var(--green);
+    box-shadow:0 0 9px rgba(41,211,145,.65);
+}
+
+/* STATS */
+.stats{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:9px;
+    margin:26px 0;
+}
+
+.stat{
+    background:rgba(255,255,255,.045);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:12px;
+    padding:15px 5px;
+}
+
+.stat strong{
+    display:block;
+    color:var(--gold);
+    font-size:17px;
+    font-weight:800;
+}
+
+.stat span{
+    display:block;
+    color:var(--muted);
+    font-size:10px;
+    margin-top:5px;
+}
+
+/* CONTENT CARD */
+.content-card{
+    text-align:left;
+    background:linear-gradient(145deg,rgba(20,39,61,.95),rgba(12,27,44,.95));
+    border:1px solid rgba(255,255,255,.09);
+    border-radius:17px;
+    padding:22px 19px;
+    margin-top:24px;
+}
+
+.content-card h2{
+    font-family:'Playfair Display',serif;
+    font-size:22px;
+    margin-bottom:18px;
+    text-align:center;
+}
+
+.benefit{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:12px 0;
+    border-bottom:1px solid rgba(255,255,255,.07);
+    font-size:13px;
+    color:#dce5ef;
+}
+
+.benefit:last-child{
+    border-bottom:none;
+}
+
+.check{
+    width:25px;
+    height:25px;
+    flex-shrink:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:8px;
+    background:rgba(41,211,145,.12);
+    color:var(--green);
+    font-weight:800;
+}
+
+/* SECOND CTA */
+.second-cta{
+    margin-top:25px;
+}
+
+/* DISCLAIMER */
+.disclaimer{
+    margin:25px 0 18px;
+    padding:13px;
+    border:1px solid rgba(255,255,255,.07);
+    border-radius:10px;
+    color:#91a0b2;
+    font-size:10px;
+    line-height:1.7;
+    text-align:center;
+}
+
+/* FOOTER */
+.footer{
+    text-align:center;
+    padding:20px 10px 25px;
+    border-top:1px solid rgba(255,255,255,.08);
+}
+
+.footer-label{
+    color:#8292a6;
+    font-size:9px;
+    letter-spacing:2px;
+    font-weight:700;
+    margin-bottom:9px;
+}
+
+.footer a{
+    color:var(--gold);
+    text-decoration:none;
+    font-size:13px;
+    font-weight:800;
+    letter-spacing:1px;
+}
+
+.footer a:hover{
+    color:#fff;
+}
+
+.footer-small{
+    color:#718096;
+    font-size:10px;
+    margin-top:12px;
+}
+
+/* MOBILE */
+@media(max-width:380px){
+    body{
+        padding:0 12px;
+    }
+
+    .main{
+        padding-top:28px;
+    }
+
+    .profile-ring{
+        width:115px;
+        height:115px;
+    }
+
+    .join-btn{
+        min-height:55px;
+        font-size:14px;
+    }
+
+    .content-card{
+        padding:19px 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="page">
+
+    <header class="header">
+        <img
+        src="https://gautam-jha-chart-compass.lovable.app/__l5e/assets-v1/9bb180a9-6ccc-4c07-b303-b494af76f367/dp.jpg"
+        alt="Gautam Kumar Jha">
+
+        <div class="header-name">Gautam Kumar Jha 📊</div>
+    </header>
+
+    <main class="main">
+
+        <div class="profile-ring">
+            <img
+            src="https://gautam-jha-chart-compass.lovable.app/__l5e/assets-v1/9bb180a9-6ccc-4c07-b303-b494af76f367/dp.jpg"
+            alt="Gautam Kumar Jha Profile">
+        </div>
+
+        <div class="tag">
+            <span class="tag-dot"></span>
+            TELEGRAM COMMUNITY
+        </div>
+
+        <h1>Gautam Kumar Jha 📊</h1>
+
+        <p class="subtitle">
+            Get exclusive market updates, educational content
+            and access to our Telegram community.
+        </p>
+
+        <!-- FIRST TELEGRAM BUTTON -->
+        <a class="join-btn"
+           href="https://t.me/+M9rV4n-kIMM0NDg1"
+           target="_blank"
+           rel="noopener noreferrer"
+           onclick="trackJoin('top')">
+
+            <svg class="telegram-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M21.7 4.4 18.5 19c-.2 1-1 1.3-1.8.8l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L6 12.5l-4.9-1.6c-1.1-.3-1.1-1.1.2-1.6L20.4 2.1c.9-.3 1.7.2 1.3 2.3z"/>
+            </svg>
+
+            JOIN TELEGRAM NOW
+        </a>
+
+        <p class="free-note">
+            100% Free · No card required · Leave anytime
+        </p>
+
+        <div class="status">
+            <span class="status-dot"></span>
+            Explore our Telegram community
+        </div>
+
+        <div class="stats">
+            <div class="stat">
+                <strong>FREE</strong>
+                <span>Community</span>
+            </div>
+
+            <div class="stat">
+                <strong>DAILY</strong>
+                <span>Updates</span>
+            </div>
+
+            <div class="stat">
+                <strong>24/7</strong>
+                <span>Access</span>
+            </div>
+        </div>
+
+        <section class="content-card">
+            <h2>What You Get Inside</h2>
+
+            <div class="benefit">
+                <span class="check">✓</span>
+                Daily market learning updates
+            </div>
+
+            <div class="benefit">
+                <span class="check">✓</span>
+                Price-action concepts and discussions
+            </div>
+
+            <div class="benefit">
+                <span class="check">✓</span>
+                Risk-management lessons
+            </div>
+
+            <div class="benefit">
+                <span class="check">✓</span>
+                Beginner-friendly educational content
+            </div>
+        </section>
+
+        <!-- SECOND TELEGRAM BUTTON -->
+        <div class="second-cta">
+            <a class="join-btn"
+               href="https://t.me/+M9rV4n-kIMM0NDg1"
+               target="_blank"
+               rel="noopener noreferrer"
+               onclick="trackJoin('bottom')">
+
+                <svg class="telegram-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M21.7 4.4 18.5 19c-.2 1-1 1.3-1.8.8l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L6 12.5l-4.9-1.6c-1.1-.3-1.1-1.1.2-1.6L20.4 2.1c.9-.3 1.7.2 1.3 2.3z"/>
+                </svg>
+
+                JOIN COMMUNITY NOW
+            </a>
+        </div>
+
+        <div class="disclaimer">
+            Disclaimer: This community shares educational information
+            and market discussions only. This is not investment advice
+            or a guarantee of profit. Trading involves market risk.
+            Please make independent and informed decisions.
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-label">PROMOTED BY</div>
+
+        <a href="https://t.me/+3XoqJNLxYHswNTc1"
+           target="_blank"
+           rel="noopener noreferrer">
+            AD BUILD AGENCY ↗
+        </a>
+
+        <div class="footer-small">
+            © 2026 Gautam Kumar Jha. All rights reserved.
+        </div>
+    </footer>
+
+</div>
+
+<script>
+function trackJoin(position){
+    if(typeof fbq === "function"){
+        fbq('trackCustom','TelegramJoinClick',{
+            button_position:position
+        });
+    }
+}
+</script>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2892725824430740');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2892725824430740&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</body>
+</html>
